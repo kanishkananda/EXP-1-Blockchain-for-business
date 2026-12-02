@@ -6,7 +6,9 @@
 # AIM
 To create a Private Blockchain and to add nodes, create accounts, transfer Ether into it by creating
 and deploying Smart contract.
+
 # PROCEDURE
+```
 1.Go to https //geth.ethereum.org/ and download the software for windows. While installing select
 both geth and development tools.
 2.To check whether the geth is installed ,run “geth” command in your command prompt.
@@ -67,8 +69,9 @@ authrpc.port 8546 --networkid { NETWORK_ID } --unlock { ADDRESS_NODE2 } --passwo
 17.Click on file and under contract, create new file named “New.sol”
 18.Save the file and go to deploy tab and click deploy.
 19.Node1 has deployed and added to blockchain.
+```
 
-#@PROGRAM
+# PROGRAM
 ```
 #Genesis file privateblock.json
 {
